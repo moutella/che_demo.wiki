@@ -4,7 +4,7 @@ _che.js_ is a Javascript implementation of the Compact Half-Ege data structure, 
 
 The main object of _che.js_ is the **Che** class, which holds references to each of the loaded levels, and orchestrates which methods of each level is called, based on which levels are loaded. You can still use the levels themselves if you feel the need, but the direct usage of the levels is not recommended nor guaranteed to work between minor and patch versions.
 
-- Che: The orchestrator of _che.js_
+- [[Che: The orchestrator of che.js|Che:-The-orchestrator-class]]
 
 Each of the levels also have a class, you can find more info about each level here
 - CheL0: The level 0 of **CHE**
