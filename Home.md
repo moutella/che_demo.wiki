@@ -1,4 +1,4 @@
-Welcome to the che_demo wiki! Here you can find documentation and code exammples for _che.js_.
+Welcome to the che.js wiki! Here you can find documentation and code exammples for _che.js_.
 
 _che.js_ is a Javascript implementation of the Compact Half-Ege data structure, a structure that aims for scalability and perforamnce on finding the adjacency between elements of the mesh. This data structure is split in four levels, each of them adding more info of the mesh on memory, that helps for faster computation of the relationship between elements of the mesh.
 
