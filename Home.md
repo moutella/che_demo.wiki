@@ -7,10 +7,10 @@ The main object of _che.js_ is the **Che** class, which holds references to each
 - [[Che: The orchestrator of che.js|Che:-The-orchestrator-class]]
 
 Each of the levels also have a class, you can find more info about each level here
-- CheL0: The level 0 of **CHE**
-- CheL1: The level 1 of **CHE**
-- CheL2: The level 2 of **CHE**
-- CheL3: The level 3 of **CHE**
+- [[CheL0: The level 0 of CHE|CheL0: The level 0 of CHE]]
+- [[CheL1: The level 1 of CHE|CheL1: The level 1 of CHE]]
+- [[CheL2: The level 2 of CHE|CheL2: The level 2 of CHE]]
+- [[CheL3: The level 3 of CHE|CheL3: The level 3 of CHE]]
 
 
 
