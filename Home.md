@@ -12,6 +12,9 @@ Each of the levels also have a class, you can find more info about each level he
 - [[CheL2: The level 2 of CHE|CheL2: The level 2 of CHE]]
 - [[CheL3: The level 3 of CHE|CheL3: The level 3 of CHE]]
 
+To help with your first impression, you can see a few code examples
+- [[Code Examples|Code Examples]]
+
 
 
 # More info
