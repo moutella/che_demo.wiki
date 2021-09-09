@@ -59,4 +59,3 @@ All of the relation methods are enhanced by the new information at level 1.
   - checks if all half-edges and their opposites are correct, i.e. if the opposite half-edge of a half-edge opposite is itself.
 - checkOrientation()
   - checks if the mesh is correctly orientated
-- checkOrientation()
